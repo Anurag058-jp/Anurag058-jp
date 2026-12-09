@@ -19,4 +19,4 @@ Focused on clean architecture, applied agentic workflows, and shipping end-to-en
 
 ### Links
 
-[Portfolio](https://portfolio.saxenaanurag058.workers.dev/) · [LinkedIn](https://www.linkedin.com/in/anurag-saxena-438538290/)) · [Email](saxenaanurag058@gmail.com)
+[Portfolio](https://portfolio.saxenaanurag058.workers.dev/) · [LinkedIn](https://www.linkedin.com/in/anurag-saxena-438538290/) · [Email](saxenaanurag058@gmail.com)
