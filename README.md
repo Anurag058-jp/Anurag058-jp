@@ -16,6 +16,13 @@ My work sits at the intersection of AI/ML, data engineering, and software develo
 
 ### Featured Projects
 
+#### [MaintAI — Predictive Maintenance Platform](https://github.com/Anurag058-jp/MaintAI)
+`FastAPI` · `Python` · `MLflow` · `Scikit-learn` · `Docker` · `CI/CD`
+
+- Built a full-stack predictive maintenance platform on the AI4I 2020 industrial dataset with a FastAPI backend, containerized Docker setup, and automated CI workflows.
+- Trained and tracked binary failure, multi-class fault type, and Isolation Forest anomaly detection models using MLflow, served through versioned prediction APIs.
+- Designed with modular architecture supporting live telemetry simulation, fault injection, ML explainability, and RAG-based alert explanations.
+
 #### [AI/ML Football Analysis System](https://github.com/Anurag058-jp/Football-analysis-system-using-Yolo-OpenCV-and-Python)
 `YOLO` · `Python` · `OpenCV` · `Computer Vision` · `Machine Learning`
 
@@ -24,16 +31,12 @@ My work sits at the intersection of AI/ML, data engineering, and software develo
 - Applied optical flow to compensate for camera movement and perspective transformation to estimate player speed and distance covered.
 - Computed live team ball-possession metrics from tracking outputs.
 
-#### MERN Stack Chat Application
-`MongoDB` · `Express.js` · `React` · `Node.js`
+#### [AI Autonomous Code Auditor](https://github.com/Anurag058-jp/AI-Autonomous-code-auditor)
+`Python` · `FastAPI` · `Tree-sitter` · `ChromaDB` · `Groq LLM` · `Docker Compose`
 
-- Developed a full-stack messaging application with structured frontend–backend integration and persistent database storage.
-
-#### Machine Learning Prediction Suite
-`Python` · `Scikit-learn` · `Pandas` · `NumPy`
-
-- Built and evaluated predictive models across regression and classification tasks including house prices, wine quality, and air quality datasets.
-- Covered end-to-end data preprocessing, feature engineering, model training, and performance evaluation.
+- Built an autonomous AI code auditing tool with CLI (Typer), web UI (Streamlit), and CI/CD workflow integration.
+- Parsed source code ASTs with Tree-sitter and indexed codebase context in ChromaDB for retrieval-augmented static analysis via the Groq LLM API.
+- Containerized services with Docker Compose and backed core workflows with automated `pytest` suites.
 
 ---
 
